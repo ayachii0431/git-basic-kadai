@@ -1,0 +1,42 @@
+PS C:\Users\ayach> cd Downloads
+PS C:\Users\ayach\Downloads> mkdir git_challenge
+
+
+    ディレクトリ: C:\Users\ayach\Downloads
+
+
+Mode                 LastWriteTime         Length N
+                                                  a
+                                                  m
+                                                  e
+----                 -------------         ------ -
+d-----        2026/04/20     22:18                g 
+                                                  i 
+                                                  t 
+                                                  _ 
+                                                  c 
+                                                  h 
+                                                  a 
+                                                  l 
+                                                  l 
+                                                  e 
+                                                  n 
+                                                  g 
+                                                  e 
+
+
+PS C:\Users\ayach\Downloads> cd git_challenge
+PS C:\Users\ayach\Downloads\git_challenge> git init
+Initialized empty Git repository in C:/Users/ayach/Downloads/git_challenge/.git/
+PS C:\Users\ayach\Downloads\git_challenge> git add hello_world.txt
+PS C:\Users\ayach\Downloads\git_challenge> git commit -m "1回目のメッセージ"
+[main (root-commit) 8178e07] 1回目のメッセージ
+ 1 file changed, 1 insertion(+)
+ create mode 100644 hello_world.txt
+PS C:\Users\ayach\Downloads\git_challenge> git add hello_world.txt
+PS C:\Users\ayach\Downloads\git_challenge> git commit -m "２回目のメッセージ"
+[main ef8c725] ２回目のメッセージ
+ 1 file changed, 2 insertions(+), 1 deletion(-)     
+PS C:\Users\ayach\Downloads\git_challenge> git log --oneline
+ef8c725 (HEAD -> main) ２回目のメッセージ
+8178e07 1回目のメッセージ
